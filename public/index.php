@@ -99,10 +99,57 @@ Flight::route('POST /reserver', function () {
     }
 
     // ========================================================================
-    // T3 (ÉTUDIANT B) : à insérer ici
-    // - R3 : délai de préparation (date_debut >= date_jour + 2 jours)
-    // - R4 : disponibilité (<= 120 couverts par jour, réservations confirmées seulement)
+    // T3 (ÉTUDIANT B) : R3 et R4
     // ========================================================================
+
+    // ---------------- R3 : Délai de préparation ----------------
+    if ($message === null) {
+        $dateDebutObj = new DateTime($dateDebut);
+        $dateJourObj = new DateTime($dateJour);
+        $ecart = (int) $dateJourObj->diff($dateDebutObj)->format('%r%a');
+        if ($ecart < 2) {
+            $message = 'R3 : Le premier jour doit être au moins 2 jours après la date du jour.';
+            $type = 'erreur';
+        }
+    }
+
+    // ---------------- R4 : Disponibilité ----------------
+    if ($message === null) {
+        $couvertsDemandes = $couverts;
+        $limiteQuotidienne = 120;
+
+        $jour = new DateTime($dateDebut);
+        $dateFinObj = new DateTime($dateFin);
+        $disponible = true;
+
+        while ($jour <= $dateFinObj) {
+            $jourStr = $jour->format('Y-m-d');
+
+            $stmt = $pdo->prepare(
+                'SELECT COALESCE(SUM(couverts), 0) FROM reservations
+                 WHERE statut = :statut
+                   AND date_debut <= :jour
+                   AND date_fin >= :jour'
+            );
+            $stmt->execute([
+                ':statut' => 'confirmee',
+                ':jour' => $jourStr,
+            ]);
+            $dejaReserves = (int) $stmt->fetchColumn();
+
+            if ($dejaReserves + $couvertsDemandes > $limiteQuotidienne) {
+                $disponible = false;
+                break;
+            }
+
+            $jour->modify('+1 day');
+        }
+
+        if (!$disponible) {
+            $message = 'R4 : Pas assez de places disponibles sur toute la période demandée.';
+            $type = 'erreur';
+        }
+    }
 
     // ---------------- Enregistrement (T1) ----------------
     if ($message === null) {
