@@ -2,14 +2,15 @@
 
 ## Le binôme
 
-| | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
-|---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
 
-Adresse du dépôt public : 
+|             | Nom et prénom                       | Numéro d'étudiant | Identifiant GitHub ou GitLab |
+| ----------- | ------------------------------------ | ------------------- | ---------------------------- |
+| Étudiant A | RAFALIMANANA Nasandratra fetraniaina | ETU004729           | Fetra4729                    |
+| Étudiant B | RATEFIHARISON hasinarivo             | ETU004745           | Hasinarivo8                  |
 
----
+Adresse du dépôt public :
+
+https://github.com/Fetra4729/cantine-s3-rafalimanana-ratefiharison.git---
 
 ## Aide-mémoire
 
@@ -78,7 +79,7 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ---
 
-## Nos décisions
+* [ ]  Nos décisions
 
 (Écrivez ici les choix du binôme : où se trouve chaque règle, pourquoi, les difficultés.)
 
@@ -88,12 +89,4 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
-2. 
-3. 
-
 ### Niveau 2
-
-1. 
-2. 
-3. 
