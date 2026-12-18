@@ -12,12 +12,11 @@
 Une ligne par demande.
 
 
-| N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
-| --- | ---- | ----- | ------------------ | ---------------------------------------------------- | ------------------- | -------------- |
-| 1   |      |       |                    |                                                      |                     |                |
-| 2   |      |       |                    |                                                      |                     |                |
+| N° | Date       | Outil               | Demande (résumé)                                                                 | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite                                       | Hash du commit                    |
+| --- | ---------- | ------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------- | --------------------------------------------------------- | --------------------------------- |
+| 1   | 18/12/2026 | OpenCode (Nemotron) | Écrire la route POST /annuler/@id et la règle R8 (annulation avec remboursement) | Gardée, puis vérifiée ligne par ligne             | Calculs manuels vérifiés sur N2-10 à N2-19 vs énoncé | (à renseigner après git commit) |
+| 2   |            |                     |                                                                                    |                                                      |                                                           |                                   |
 
 ## Bilan personnel
 
-- Une réponse de l'IA que j'ai trouvée fausse ou incomplète, et comment je l'ai vu :
-- Une partie de mon code que je sais expliquer sans l'aide de l'IA :
+- Une réponse de l'IA que j'ai trouvée fausse ou incomplète, et comment je l'ai vu : aucune réponse fausse détectée pour l'instant ; j'ai vérifié chaque calcul de remboursement (pourcentage selon l'écart) manuellement contre l'énoncé.

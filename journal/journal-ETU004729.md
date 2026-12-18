@@ -6,8 +6,8 @@
 - **Numéro d'étudiant** : 4729
 - **Rôle dans le binôme** : A
 - **Dépôt** : https://github.com/Fetra4729/cantine-s3-rafalimanana-ratefiharison
-- **Binôme** :
- Ratefiharison Hasinarivo
+- **Binôme** :Ratefiharison Hasinarivo
+
 ## Journal des tâches
 
 Une ligne par tâche (ou par correction importante).
@@ -19,7 +19,7 @@ Une ligne par tâche (ou par correction importante).
 |      |        |                |                                    |                                           |
 |      |        |                |                                    |                                           |
 
-## Difficultés rencontrées
+* [ ]  Difficultés rencontrées
 
 (Un problème, la cause trouvée, la solution.)
 
