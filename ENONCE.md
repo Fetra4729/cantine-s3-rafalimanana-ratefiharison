@@ -84,7 +84,7 @@ Les cas ne s'influencent pas entre eux : on peut les passer dans n'importe quel 
 
 ### Message du client
 
-> Bonjour, je suis Hanta, la responsable de la cantine. Chaque semaine, je reçois des demandes par téléphone et je les écris sur un cahier. Il y a des erreurs : des noms oubliés, des dates impossibles, des jours où je promets plus de repas que la cuisine ne peut en servir. Je voudrais que le site refuse les mauvaises demandes avant de les enregistrer. Merci !
+> * [ ]  Bonjour, je suis Hanta, la responsable de la cantine. Chaque semaine, je reçois des demandes par téléphone et je les écris sur un cahier. Il y a des erreurs : des noms oubliés, des dates impossibles, des jours où je promets plus de repas que la cuisine ne peut en servir. Je voudrais que le site refuse les mauvaises demandes avant de les enregistrer. Merci !
 
 ### Travail demandé
 
