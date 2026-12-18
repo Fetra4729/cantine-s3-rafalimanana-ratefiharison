@@ -191,7 +191,7 @@ Répondez en quelques phrases dans `NOTES.md`.
 
 ### Message du client
 
-> Merci, les refus fonctionnent bien ! Maintenant, je voudrais que le site calcule le prix, comme je le fais à la calculette. Pour les demandes faites au dernier moment, je majore le prix de 10 %. Pour les gros groupes, je fais une remise de 10 %. Je ne veux pas de petite monnaie : j'arrondis toujours à la centaine d'Ariary. Et quand un client annule, je le rembourse selon le temps qui reste avant son premier repas.
+> * [ ]  Merci, les refus fonctionnent bien ! Maintenant, je voudrais que le site calcule le prix, comme je le fais à la calculette. Pour les demandes faites au dernier moment, je majore le prix de 10 %. Pour les gros groupes, je fais une remise de 10 %. Je ne veux pas de petite monnaie : j'arrondis toujours à la centaine d'Ariary. Et quand un client annule, je le rembourse selon le temps qui reste avant son premier repas.
 
 ### Travail demandé
 
